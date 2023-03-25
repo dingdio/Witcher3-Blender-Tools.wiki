@@ -9,7 +9,7 @@
 - The default folder is "Mod" but you can toggle that with "is DLC"
 - when importing .w2mesh back from your project folder it will check the Raw folder for .tga before checking your main .tga texture folder set in add-on preferences.
 - Only uncooked .w2mesh are exported and need to be cooked before packing mod/dlc. The uncooked files have more precise and uncompressed values. Cooked mesh buffers my be supported in the future.
-![mesh export](https://user-images.githubusercontent.com/4729750/227614069-a9acb7f3-abcb-42f2-a5fc-0b7d269409ab.jpg)
+![mesh export](https://user-images.githubusercontent.com/4729750/227741713-da3db87f-83b1-445c-bb38-4fb33ef4942e.jpg)
 
 # Material Settings
 Currently materials work like this as of v0.6
